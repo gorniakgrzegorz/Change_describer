@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <rect x="8" y="8" width="240" height="240" rx="46" fill="#00bde7"/>
+  <!-- previous version: dashed outline -->
+  <path d="M40 70 L126 46 L152 92 L118 152 L46 138 Z"
+        fill="none" stroke="#ffffff" stroke-width="14"
+        stroke-dasharray="26 18" stroke-linejoin="round"
+        stroke-linecap="round" opacity="0.9"/>
+  <!-- current version: solid shape -->
+  <path d="M100 112 L200 90 L220 148 L180 212 L106 194 Z"
+        fill="#ffffff" stroke="#0091b5" stroke-width="10"
+        stroke-linejoin="round"/>
+</svg>
